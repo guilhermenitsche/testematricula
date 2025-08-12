@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadastro de Matrícula Escolar</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: url('27c9f59c392ca08d8a8917a5aec25a9b8ca07de3.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .form-box {
+            background: rgba(255, 255, 255, 0.92);
+            padding: 20px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            width: 900px;
+            max-width: 95%;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 22px;
+        }
+
+        .section-title {
+            margin-top: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 4px;
+            grid-column: span 2;
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 12px;
+        }
+
+        label {
+            display: block;
+            color: #333;
+            font-weight: bold;
+            font-size: 12px;
+            margin-bottom: 2px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 12px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: none;
+            grid-column: span 2;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+        }
+
+        button {
+            grid-column: span 2;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        @media (max-width: 768px) {
+            form {
+                grid-template-columns: 1fr;
+            }
+            .section-title,
+            textarea,
+            button {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="form-box">
+        <h2>Cadastro de Matrícula Escolar</h2>
+        <form>
+            <!-- Identificação do Aluno -->
+            <div class="section-title">Identificação do Aluno</div>
+
+            <div>
+                <label>Aluno(a)</label>
+                <input type="text" name="aluno" />
+            </div>
+            <div>
+                <label>Sexo</label>
+                <input type="text" name="sexo" />
+            </div>
+
+            <div>
+                <label>Cor/Raça</label>
+                <input type="text" name="cor_raca" />
+            </div>
+            <div>
+                <label>Nome Social</label>
+                <input type="text" name="nome_social" />
+            </div>
+
+            <div>
+                <label>Nome Afetivo</label>
+                <input type="text" name="nome_afetivo" />
+            </div>
+            <div>
+                <label>Data de Nascimento</label>
+                <input type="date" name="data_nascimento" />
+            </div>
+
+            <div>
+                <label>Cód. REME</label>
+                <input type="text" name="cod_reme" />
+            </div>
+            <div>
+                <label>ID</label>
+                <input type="text" name="id" />
+            </div>
+
+            <div>
+                <label>Dados da Certidão de Nascimento</label>
+                <input type="text" name="certidao" />
+            </div>
+            <div>
+                <label>Nacionalidade</label>
+                <input type="text" name="nacionalidade" value="BRASILEIRO(A)" />
+            </div>
+
+            <div>
+                <label>Naturalidade (Cidade e Estado)</label>
+                <input type="text" name="naturalidade" />
+            </div>
+            <div>
+                <label>RG</label>
+                <input type="text" name="rg" />
+            </div>
+
+            <div>
+                <label>CPF</label>
+                <input type="text" name="cpf" />
+            </div>
+            <div>
+                <label>Filiação</label>
+                <input type="text" name="filiacao" />
+            </div>
+
+            <div class="checkbox-group" style="grid-column: span 2;">
+                <label>Possui deficiência?</label>
+                <label><input type="radio" name="deficiencia" value="sim" /> Sim</label>
+                <label><input type="radio" name="deficiencia" value="nao" /> Não</label>
+                <input type="text" placeholder="Qual?" style="flex:1;" />
+            </div>
+
+            <div class="checkbox-group" style="grid-column: span 2;">
+                <label>Tem alergia?</label>
+                <label><input type="radio" name="alergia" value="sim" /> Sim</label>
+                <label><input type="radio" name="alergia" value="nao" /> Não</label>
+                <input type="text" placeholder="Do quê?" style="flex:1;" />
+            </div>
+
+            <div class="checkbox-group" style="grid-column: span 2;">
+                <label>Beneficiário do Bolsa Família?</label>
+                <label><input type="radio" name="bolsa" value="sim" /> Sim</label>
+                <label><input type="radio" name="bolsa" value="nao" /> Não</label>
+            </div>
+
+            <div style="grid-column: span 2;">
+                <label>Número do NIS</label>
+                <input type="text" name="nis" />
+            </div>
+
+            <!-- Requerimento de Matrícula -->
+            <div class="section-title">Requerimento de Matrícula - Ensino Fundamental</div>
+
+            <div>
+                <label>Ano</label>
+                <input type="text" name="ano" />
+            </div>
+            <div>
+                <label>Turma</label>
+                <input type="text" name="turma" />
+            </div>
+
+            <div>
+                <label>Turno</label>
+                <input type="text" name="turno" />
+            </div>
+            <div>
+                <label>Ano Letivo</label>
+                <input type="text" name="ano_letivo" />
+            </div>
+
+            <div style="grid-column: span 2;">
+                <label>Endereço</label>
+                <input type="text" name="endereco" />
+            </div>
+            <div>
+                <label>Complemento</label>
+                <input type="text" name="complemento" />
+            </div>
+            <div>
+                <label>Bairro</label>
+                <input type="text" name="bairro" />
+            </div>
+            <div>
+                <label>CEP</label>
+                <input type="text" name="cep" />
+            </div>
+
+            <div style="grid-column: span 2;">
+                <label>Telefones</label>
+                <input type="text" name="telefones" />
+            </div>
+
+            <div class="checkbox-group" style="grid-column: span 2;">
+                <label>Autoriza uso de imagem?</label>
+                <label><input type="radio" name="imagem" value="sim" /> Sim</label>
+                <label><input type="radio" name="imagem" value="nao" /> Não</label>
+            </div>
+
+            <div class="checkbox-group" style="grid-column: span 2;">
+                <label><input type="checkbox" name="vacina" /> Apresentou carteira de vacinação</label>
+            </div>
+
+            <div>
+                <label>Cidade</label>
+                <input type="text" name="cidade" />
+            </div>
+            <div>
+                <label>Data</label>
+                <input type="date" name="data" />
+            </div>
+
+            <!-- Observações -->
+            <div class="section-title">Observações</div>
+            <textarea rows="3" name="observacoes"></textarea>
+
+            <button type="submit">Enviar Matrícula</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

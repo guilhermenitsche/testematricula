@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Área de Matrícula</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+            background: url('27c9f59c392ca08d8a8917a5aec25a9b8ca07de3.jpg') no-repeat center center fixed;
+        height: 100vh;
+        display: flex;
+    }
+
+    /* Menu lateral à esquerda */
+    .sidebar {
+        width: 280px;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(12px);
+        box-shadow: 2px 0 8px rgba(0,0,0,0.2);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 40px;
+    }
+
+    .sidebar h1 {
+        color: #fff;
+        margin-bottom: 40px;
+        font-size: 2.4rem;
+        font-weight: bold;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        letter-spacing: 1px;
+    }
+
+    .menu-btn {
+        width: 90%;
+        padding: 20px 0;
+        margin: 15px 0;
+        border: none;
+        border-radius: 16px;
+        font-size: 1.3rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .menu-btn.matricula {
+        background: rgba(255, 255, 255, 0.85);
+        color: #001a66;
+    }
+
+    .menu-btn.rematricula {
+        background: rgba(255, 255, 255, 0.85);
+        color: #001a66;
+    }
+
+    .menu-btn.aluno {
+        background: rgba(255, 255, 255, 0.85);
+        color: #001a66;
+    }
+
+    .menu-btn.ajustes {
+        background: rgba(255, 255, 255, 0.85);
+        color: #001a66;
+    }
+
+    .menu-btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    }
+
+    /* Conteúdo principal */
+    .content {
+        flex: 1;
+        padding: 40px;
+        color: white;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+    }
+
+    .top-menu {
+        display: flex;
+        justify-content: flex-end;
+        gap: 20px;
+        margin-bottom: 40px;
+    }
+
+    .top-menu a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .top-menu a:hover {
+        text-decoration: underline;
+    }
+
+    h2 {
+        font-size: 2.5rem;
+        margin-top: 0;
+    }
+</style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1>SIME</h1>
+        <button onclick="window.location.href='testepaginadematricula.html'" class="menu-btn matricula">+ Matrícula</button>
+        <button class="menu-btn rematricula">+ Rematrícula</button>
+        <button class="menu-btn aluno">Aluno</button>
+        <button class="menu-btn ajustes">Ajustes</button>
+    </div>
+
+    <div class="content">
+        <div class="top-menu">
+            <a href="#">Contato</a>
+            <a href="#">Sobre</a>
+            <a href="#">Ajuda</a>
+        </div>
+        <h2>Área de Matrícula</h2>
+        <p>Selecione uma das opções no menu ao lado para iniciar o processo de matrícula ou rematrícula.</p>
+    </div>
+
+</body>
+</html>
